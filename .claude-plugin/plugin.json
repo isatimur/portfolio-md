@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "portfolio-md",
+  "displayName": "Portfolio",
+  "version": "0.1.0",
+  "description": "Give your agent your projects and pictures, get a portfolio PDF and a one-page site to send to clients. A landscape PDF, a one-page site with a lightbox and a contact sheet, in five themes. Install: /plugin marketplace add isatimur/portfolio-md.",
+  "author": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "homepage": "https://isatimur.github.io/portfolio-md/",
+  "repository": "https://github.com/isatimur/portfolio-md",
+  "license": "MIT",
+  "keywords": ["portfolio", "pdf", "one-page-site", "agent-skill", "claude-code", "claude-skill"]
+}

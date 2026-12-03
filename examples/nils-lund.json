@@ -1,0 +1,86 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/portfolio-md/main/schema/portfolio-md.schema.json",
+  "lang": "en",
+  "theme": "designer",
+  "paper": "letter",
+  "person": {
+    "name": "Nils Okafor-Lund",
+    "role": "Brand and identity designer",
+    "tagline": "Clear marks, strict grids and one good colour.",
+    "location": "Malmö, Sweden",
+    "about": "I design identities for small cultural and food businesses. Every project starts with a grid and ends with a rule sheet that the client can follow without me.",
+    "email": "nils@oklund.example.com",
+    "website": "oklund.example.com",
+    "phone": "555-0142"
+  },
+  "cover": {
+    "src": "art/nils-lund/fjord-1.svg",
+    "alt": "Generated Swiss composition: white ground, a red circle, black bars and thin lines",
+    "caption": "Fjord Coffee, mark study"
+  },
+  "projects": [
+    {
+      "title": "Fjord Coffee",
+      "client": "Fjord Coffee Roasters",
+      "year": 2025,
+      "role": "Identity, packaging",
+      "summary": "A roastery identity built from one circle and four bars, repeated on every bag.",
+      "problem": "Ten bag colours, one shelf, and no way to tell the roasts apart.",
+      "approach": "One grid, one circle, and a colour for each roast.",
+      "outcome": "The bags now read as one family from across the room.",
+      "images": [
+        { "src": "art/nils-lund/fjord-1.svg", "alt": "Generated geometric composition on white", "caption": "Light roast" },
+        { "src": "art/nils-lund/fjord-2.svg", "alt": "Generated geometric composition on black", "caption": "Dark roast" },
+        { "src": "art/nils-lund/fjord-3.svg", "alt": "Generated geometric composition on red", "caption": "Espresso" },
+        { "src": "art/nils-lund/fjord-4.svg", "alt": "Generated geometric composition on pale grey", "caption": "Filter" },
+        { "src": "art/nils-lund/fjord-5.svg", "alt": "Generated geometric composition on blue", "caption": "Decaf" },
+        { "src": "art/nils-lund/fjord-6.svg", "alt": "Generated geometric composition on yellow", "caption": "Seasonal" }
+      ]
+    },
+    {
+      "title": "Paper Mill Festival",
+      "client": "Paper Mill Arts Collective",
+      "year": 2024,
+      "role": "Identity, posters",
+      "summary": "A festival identity made of triangles cut from one sheet of paper.",
+      "images": [
+        { "src": "art/nils-lund/mill-1.svg", "alt": "Generated grid of circles, squares and triangles", "caption": "Main poster" },
+        { "src": "art/nils-lund/mill-2.svg", "alt": "Generated tall composition on pale grey", "caption": "Programme cover" },
+        { "src": "art/nils-lund/mill-3.svg", "alt": "Generated composition on red", "caption": "Banner" }
+      ]
+    },
+    {
+      "title": "Common Ground",
+      "client": "Common Ground Housing Trust",
+      "year": 2023,
+      "role": "Identity",
+      "summary": "A calm identity for a housing trust, designed to work in black on one colour of paper.",
+      "approach": "A grid of squares in which each square stands for a home.",
+      "images": [
+        { "src": "art/nils-lund/common-ground.svg", "alt": "Generated grid of squares, circles and triangles on white", "caption": "Annual report cover" }
+      ]
+    },
+    {
+      "title": "Tidal",
+      "client": "Tidal Swim Club",
+      "year": 2025,
+      "role": "Identity, wayfinding",
+      "summary": "Signs, towels and a swim cap for a club that meets at the harbour.",
+      "images": [
+        { "src": "art/nils-lund/tidal-1.svg", "alt": "Generated composition on black", "caption": "Cap" },
+        { "src": "art/nils-lund/tidal-2.svg", "alt": "Generated composition on red", "caption": "Towel" },
+        { "src": "art/nils-lund/tidal-3.svg", "alt": "Generated grid on dark ground", "caption": "Sign" },
+        { "src": "art/nils-lund/tidal-4.svg", "alt": "Generated composition on blue", "caption": "Locker" },
+        { "src": "art/nils-lund/tidal-5.svg", "alt": "Generated composition on yellow", "caption": "Membership card" },
+        { "src": "art/nils-lund/tidal-6.svg", "alt": "Generated grid on pale ground", "caption": "Timetable" },
+        { "src": "art/nils-lund/tidal-7.svg", "alt": "Generated wide composition", "caption": "Harbour banner" }
+      ]
+    },
+    {
+      "title": "Notes on process",
+      "year": 2025,
+      "role": "Writing",
+      "summary": "Start with the grid. Pick one colour. Show the client the rule sheet before the logo."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Portfolio",
+      "description": "Give your agent your projects and pictures, get a portfolio PDF and a one-page site to send to clients.",
+      "skills": ["portfolio-md"]
+    }
+  ]
+}

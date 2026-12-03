@@ -1,0 +1,94 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/portfolio-md/main/schema/portfolio-md.schema.json",
+  "lang": "en",
+  "theme": "architect",
+  "paper": "a4",
+  "person": {
+    "name": "Alder & Rowe",
+    "role": "Architecture studio",
+    "tagline": "Small public buildings and homes that stay warm, quiet and easy to repair.",
+    "location": "Leeds, United Kingdom",
+    "about": "We are two architects in a shared studio above a bicycle shop. We draw every project by hand first, then build the model, then talk to the people who will use the building.\n\nMost of our work is a library, a pavilion, a block of homes or a house for a family we have met more than once.",
+    "email": "hello@alderrowe.example.com",
+    "website": "alderrowe.example.com",
+    "phone": "07700 900118"
+  },
+  "cover": {
+    "src": "art/alder-rowe/orchard-axon.svg",
+    "alt": "Generated line drawing of stacked cubes in isometric view, black lines on pale grey",
+    "caption": "Orchard Pavilion, axonometric study"
+  },
+  "projects": [
+    {
+      "title": "Tidewater House",
+      "client": "A private family",
+      "year": 2024,
+      "role": "Architect and lead designer",
+      "summary": "A family house on a tidal estuary, raised on a brick plinth so the ground floor can flood without harm.",
+      "problem": "The site floods twice a year. The family wanted to stay close to the water and sleep dry.",
+      "approach": "We lifted the living rooms one storey, kept the ground floor as a washable workshop, and drew every junction so a local builder could repair it.",
+      "outcome": "The house stands in the estuary landscape and the family uses the workshop all year.",
+      "images": [
+        { "src": "art/alder-rowe/tidewater-plan.svg", "alt": "Generated floor plan drawing: thick outer walls, two partitions and door swings", "caption": "First floor plan" },
+        { "src": "art/alder-rowe/tidewater-elevation.svg", "alt": "Generated elevation drawing: three stacked storeys with rows of dark windows", "caption": "South elevation" },
+        { "src": "art/alder-rowe/tidewater-section.svg", "alt": "Generated section drawing: floor slabs joined by a zigzag stair", "caption": "Section through the stair" }
+      ]
+    },
+    {
+      "title": "Kiln Street Library",
+      "client": "Kiln Street Neighbourhood Trust",
+      "year": 2023,
+      "role": "Architect",
+      "summary": "A reading room and a children's corner in a former tile warehouse, lit from the roof.",
+      "problem": "The trust had a leaking warehouse and a small budget.",
+      "approach": "We kept the steel frame, added a clerestory and fitted out the rooms with simple timber shelves.",
+      "outcome": "The library opened on its planned date and now also hosts the street's winter market.",
+      "images": [
+        { "src": "art/alder-rowe/kiln-street.svg", "alt": "Generated night drawing: outlined buildings with lit windows on a black ground", "caption": "Kiln Street at night" }
+      ]
+    },
+    {
+      "title": "Orchard Pavilion",
+      "client": "Marsh End Allotment Society",
+      "year": 2022,
+      "role": "Architect",
+      "summary": "A timber pavilion at the end of the allotments for tea, seed swaps and shelter from rain.",
+      "approach": "A single timber frame, open on three sides, built by volunteers over four weekends.",
+      "outcome": "Volunteers raised the frame themselves and now look after it.",
+      "images": [
+        { "src": "art/alder-rowe/orchard-axon.svg", "alt": "Generated isometric drawing of stacked cubes", "caption": "Axonometric" },
+        { "src": "art/alder-rowe/orchard-elevation.svg", "alt": "Generated elevation drawing of a low building with a flat roof", "caption": "Long elevation" }
+      ]
+    },
+    {
+      "title": "Lantern Court",
+      "client": "Hollin Homes Cooperative",
+      "year": 2025,
+      "role": "Architect and landscape lead",
+      "summary": "Twelve cooperative homes around a shared courtyard, drawn at every scale from site plan to door handle.",
+      "problem": "The cooperative needed homes with low running costs and a courtyard that every household would use.",
+      "approach": "We drew the courtyard first, then folded the homes around it. Every home gets daylight from two sides.",
+      "outcome": "The homes are under construction and the cooperative reviews each drawing set with us.",
+      "images": [
+        { "src": "art/alder-rowe/lantern-1.svg", "alt": "Generated site plan drawing", "caption": "Site plan" },
+        { "src": "art/alder-rowe/lantern-2.svg", "alt": "Generated elevation drawing of a stepped terrace", "caption": "Courtyard elevation" },
+        { "src": "art/alder-rowe/lantern-3.svg", "alt": "Generated axonometric drawing of stacked blocks", "caption": "Axonometric of the north row" },
+        { "src": "art/alder-rowe/lantern-4.svg", "alt": "Generated section drawing with a stair", "caption": "Section through a home" },
+        { "src": "art/alder-rowe/lantern-5.svg", "alt": "Generated axonometric drawing of a cluster of cubes", "caption": "Massing study" },
+        { "src": "art/alder-rowe/lantern-6.svg", "alt": "Generated long elevation drawing", "caption": "East elevation" },
+        { "src": "art/alder-rowe/lantern-7.svg", "alt": "Generated floor plan drawing", "caption": "Ground floor plan" },
+        { "src": "art/alder-rowe/lantern-8.svg", "alt": "Generated section drawing of two storeys", "caption": "Cross section" }
+      ]
+    },
+    {
+      "title": "Pier Studio",
+      "client": "A sculptor",
+      "year": 2021,
+      "role": "Architect",
+      "summary": "A one-room studio on a pier, with a north window as tall as the wall.",
+      "images": [
+        { "src": "art/alder-rowe/pier-studio.svg", "alt": "Generated isometric drawing of cubes stacked in a tall column", "caption": "Axonometric of the studio" }
+      ]
+    }
+  ]
+}

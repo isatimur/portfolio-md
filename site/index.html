@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio · Give your agent your projects and pictures, get a portfolio PDF and a one-page site to send to clients.</title>
+<meta name="description" content="Give your agent your projects and pictures, get a portfolio PDF and a one-page site to send to clients. An open-source agent skill and zero-dependency Node CLI.">
+<link rel="canonical" href="https://isatimur.github.io/portfolio-md/">
+<meta name="theme-color" content="#0e1018">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Portfolio">
+<meta property="og:description" content="Give your agent your projects and pictures, get a portfolio PDF and a one-page site to send to clients.">
+<meta property="og:url" content="https://isatimur.github.io/portfolio-md/">
+<meta property="og:image" content="https://isatimur.github.io/portfolio-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Portfolio: a fan of portfolio pages in five themes, with the line: give your agent your projects and pictures, get a portfolio PDF and a one-page site.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Instrument+Sans:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="portfolio-md home"><span class="mark" aria-hidden="true"></span>portfolio-md</a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#outputs">Outputs</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="https://github.com/isatimur/portfolio-md">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Portfolio · an open-source agent skill</p>
+      <h1>Give your agent your <em>projects and pictures</em>, get a portfolio PDF and a one-page site to send to clients.</h1>
+      <div class="hero-row">
+        <p class="lede">You list the work. Your agent writes one small JSON file, picks a layout for every project, and builds three files: a landscape PDF, a site with a lightbox, and a contact sheet. Your pictures stay yours: nothing is fetched or invented.</p>
+        <div class="cta">
+          <a class="btn" href="#install">Install the skill</a>
+          <a class="btn btn-quiet" href="examples/ilya-brandt-site.html">Open a live site</a>
+        </div>
+      </div>
+    </div>
+    <div class="fan" aria-label="Pages from five example portfolios, each in a different theme">
+      <a class="pg p1" href="examples/alder-rowe.pdf"><img src="shots/alder-rowe-cover.jpg" width="1124" height="795" alt="Cover of an architecture studio portfolio: monochrome, light capitals, a line drawing of stacked cubes"></a>
+      <a class="pg p2" href="examples/odalys-finch.pdf"><img src="shots/odalys-finch-cover.jpg" width="1124" height="795" alt="Cover of an illustrator portfolio: sky-blue page, a yellow sun and a round blue creature"></a>
+      <a class="pg p3" href="examples/ilya-brandt.pdf"><img src="shots/ilya-brandt-cover.jpg" width="1210" height="681" alt="Cover of a photographer portfolio: black page, italic serif name and a dusk landscape"></a>
+      <a class="pg p4" href="examples/nils-lund.pdf"><img src="shots/nils-lund-cover.jpg" width="1056" height="816" alt="Cover of a designer portfolio: red and white Swiss grid with a heavy name"></a>
+      <a class="pg p5" href="examples/edda-marsh.pdf"><img src="shots/edda-marsh-cover.jpg" width="1124" height="795" alt="Cover of a potter's portfolio: warm paper, italic serif name and a glazed vessel on green"></a>
+    </div>
+    <p class="wrap fan-note">The pictures are generated abstract artwork, not photographs. Every page here is real output from the engine. Click a page for the PDF.</p>
+  </section>
+
+  <section id="outputs" class="light" aria-labelledby="outputs-title">
+    <div class="wrap">
+      <p class="kicker">One JSON file, three outputs</p>
+      <h2 id="outputs-title">The PDF, the site and the contact sheet.</h2>
+      <div class="outs">
+        <article class="out out-pdf">
+          <a class="shot" href="examples/edda-marsh.pdf"><img src="shots/edda-marsh-page.jpg" width="1124" height="795" loading="lazy" alt="A page of the PDF: a project title, a client table and four pictures of glazed jugs"></a>
+          <h3>A landscape PDF</h3>
+          <p>A4, US Letter or 16:9. A cover, an about page, a page or two for each project, and a contact page. The type fits the page, so every page prints as one sheet.</p>
+        </article>
+        <article class="out out-site">
+          <a class="shot shot-site" href="examples/ilya-brandt-site.html"><img src="shots/ilya-brandt-site.jpg" width="1440" height="900" loading="lazy" alt="The top of a photographer's one-page site: a black page, an italic name and a dusk landscape"></a>
+          <h3>A one-page site</h3>
+          <p>One HTML file with the pictures inside. It reads well on a phone and has a lightbox you can use from the keyboard. Upload it anywhere, or email it.</p>
+        </article>
+        <article class="out out-sheet">
+          <a class="shot" href="examples/alder-rowe-sheet.html"><img src="shots/sheet.jpg" width="1124" height="794" loading="lazy" alt="A contact sheet: fifteen line drawings in a grid, each with a number and a caption"></a>
+          <h3>A contact sheet</h3>
+          <p>Every picture as a thumbnail with its number and caption, fifteen to a page. Good for a client who wants to say “number 04.03”.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap two-col">
+      <div>
+        <p class="kicker">How it works</p>
+        <h2 id="how-title">Ask your agent.</h2>
+        <blockquote class="ask">“Make me a portfolio from the folder <code>work/</code>. Four projects. Use the dark gallery look, and make a PDF for A4.”</blockquote>
+      </div>
+      <ol class="steps">
+        <li><b>It asks</b> for what is missing: names, years, roles, and what each picture shows.</li>
+        <li><b>It chooses a layout</b> for every project from the number and the shape of its pictures. You can override any of them.</li>
+        <li><b>It shows three themes</b> side by side, then builds the PDF, the site and the contact sheet.</li>
+      </ol>
+    </div>
+    <div class="wrap layouts">
+      <h3>Five layouts, chosen for you</h3>
+      <ul>
+        <li><b>hero</b> One wide picture across the page.</li>
+        <li><b>split</b> One tall or square picture beside the text.</li>
+        <li><b>two-up</b> Two pictures, widths follow their shapes.</li>
+        <li><b>grid</b> Three to six pictures, then more pages.</li>
+        <li><b>quote</b> No pictures: a page of words.</li>
+      </ul>
+      <p>The rule is a small function with tests, so the same pictures always give the same page.</p>
+    </div>
+  </section>
+
+  <section id="themes" class="light" aria-labelledby="themes-title">
+    <div class="wrap">
+      <p class="kicker">Five themes</p>
+      <h2 id="themes-title">Each theme is a different way of hanging the work.</h2>
+      <div class="themes">
+        <figure class="theme">
+          <a href="examples/alder-rowe-site.html"><img src="shots/alder-rowe-page.jpg" width="1124" height="795" loading="lazy" alt="Architect theme: a project page with hairline frames, a drawing register number and three line drawings"></a>
+          <figcaption><b>architect</b> Monochrome drawing sheet. Light capitals, mono labels, hairlines.</figcaption>
+        </figure>
+        <figure class="theme">
+          <a href="examples/odalys-finch-site.html"><img src="shots/odalys-finch-page.jpg" width="1124" height="795" loading="lazy" alt="Illustrator theme: sky-blue page, sticker number, four round creatures with hard shadows and handwritten captions"></a>
+          <figcaption><b>illustrator</b> Chunky type, sticker labels, hard shadows.</figcaption>
+        </figure>
+        <figure class="theme">
+          <a href="examples/ilya-brandt-site.html"><img src="shots/ilya-brandt-page.jpg" width="1210" height="681" loading="lazy" alt="Photographer theme: black page, light serif title and three tall dusk landscapes"></a>
+          <figcaption><b>photographer</b> Dark gallery. Light serif, spaced capitals.</figcaption>
+        </figure>
+        <figure class="theme">
+          <a href="examples/nils-lund-site.html"><img src="shots/nils-lund-page.jpg" width="1056" height="816" loading="lazy" alt="Designer theme: white page, a giant red project number and six Swiss geometric posters"></a>
+          <figcaption><b>designer</b> Swiss grid. Heavy grotesque, giant red numerals.</figcaption>
+        </figure>
+        <figure class="theme">
+          <a href="examples/edda-marsh-site.html"><img src="shots/edda-marsh-page.jpg" width="1124" height="795" loading="lazy" alt="Craftsperson theme: warm paper, serif title and four glazed jugs mounted on card"></a>
+          <figcaption><b>craftsperson</b> Warm paper. Soft serif, pictures mounted on card.</figcaption>
+        </figure>
+        <figure class="theme theme-pt">
+          <a href="examples/ines-calado-site.html"><img src="shots/ines-calado-page.jpg" width="1124" height="795" loading="lazy" alt="A Portuguese portfolio in the illustrator theme: labels read Cliente, Ano and Função, with four blue and white tile motifs"></a>
+          <figcaption><b>em português</b> Labels follow the language: pt, es, fr and de are built in.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="lightbox" aria-labelledby="lb-title">
+    <div class="wrap two-col">
+      <div>
+        <p class="kicker">On the site</p>
+        <h2 id="lb-title">A lightbox that works with a keyboard.</h2>
+        <p class="body">Enter opens a picture. The arrow keys move between pictures, Home and End jump to the first and last, Escape closes, and focus returns to the picture you opened. It is plain JavaScript, about thirty lines, inside the page.</p>
+        <p class="body">On a phone the same page folds to one or two columns.</p>
+      </div>
+      <a class="lb-shot" href="examples/ilya-brandt-site.html"><img src="shots/lightbox.jpg" width="1440" height="900" loading="lazy" alt="The lightbox open over the photographer's site: one tall dusk landscape, its caption and a counter reading 1 of 3"></a>
+    </div>
+  </section>
+
+  <section id="install" aria-labelledby="install-title">
+    <div class="wrap">
+      <p class="kicker">Install</p>
+      <h2 id="install-title">Three ways in.</h2>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/portfolio-md
+/plugin install portfolio-md@portfolio-md</code></pre>
+        </div>
+        <div>
+          <h3>Any agent, via skills.sh</h3>
+          <pre><code>npx skills add isatimur/portfolio-md</code></pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre><code>npx github:isatimur/portfolio-md build portfolio.json --out-dir out</code></pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. Nothing else to install. PDF export uses Playwright when it is there; without it, print the HTML from a browser.</p>
+    </div>
+  </section>
+
+  <section class="light" aria-labelledby="ex-title">
+    <div class="wrap">
+      <p class="kicker">Examples</p>
+      <h2 id="ex-title">Six invented portfolios.</h2>
+      <p class="section-lede">Made-up people and studios, with generated artwork. Each one links to its PDF, its site and its contact sheet.</p>
+      <ul class="examples">
+        <li><b>Alder &amp; Rowe</b> Architecture studio · architect <a href="examples/alder-rowe.pdf">PDF</a> <a href="examples/alder-rowe-site.html">Site</a> <a href="examples/alder-rowe-sheet.html">Sheet</a></li>
+        <li><b>Odalys Finch</b> Children’s book illustrator · illustrator <a href="examples/odalys-finch.pdf">PDF</a> <a href="examples/odalys-finch-site.html">Site</a> <a href="examples/odalys-finch-sheet.html">Sheet</a></li>
+        <li><b>Ilya Brandt</b> Photographer · photographer, 16:9 <a href="examples/ilya-brandt.pdf">PDF</a> <a href="examples/ilya-brandt-site.html">Site</a> <a href="examples/ilya-brandt-sheet.html">Sheet</a></li>
+        <li><b>Nils Okafor-Lund</b> Brand designer · designer, US Letter <a href="examples/nils-lund.pdf">PDF</a> <a href="examples/nils-lund-site.html">Site</a> <a href="examples/nils-lund-sheet.html">Sheet</a></li>
+        <li><b>Edda Marsh</b> Potter and woodworker · craftsperson <a href="examples/edda-marsh.pdf">PDF</a> <a href="examples/edda-marsh-site.html">Site</a> <a href="examples/edda-marsh-sheet.html">Sheet</a></li>
+        <li><b>Inês Calado</b> Designer de azulejos · em português <a href="examples/ines-calado.pdf">PDF</a> <a href="examples/ines-calado-site.html">Site</a> <a href="examples/ines-calado-sheet.html">Sheet</a></li>
+      </ul>
+      <figure class="phone">
+        <img src="shots/mobile.jpg" width="780" height="1688" loading="lazy" alt="The craftsperson site on a phone: the name in italic serif, a line about plates and jugs, and a glazed vessel on green">
+        <figcaption>The same site on a 390 px phone.</figcaption>
+      </figure>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="wordmark"><span class="mark" aria-hidden="true"></span>portfolio-md</p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/portfolio-md">Source on GitHub</a>.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

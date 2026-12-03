@@ -1,0 +1,80 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/portfolio-md/main/schema/portfolio-md.schema.json",
+  "lang": "en",
+  "theme": "craftsperson",
+  "paper": "a4",
+  "person": {
+    "name": "Edda Marsh",
+    "role": "Potter and woodworker",
+    "tagline": "Plates, jugs and benches made slowly, to be used every day.",
+    "location": "Hebden Bridge, United Kingdom",
+    "about": "I make tableware in salt-glazed stoneware and small furniture in oak and ash. Everything leaves the workshop with a mark underneath.\n\nI fire in a wood kiln twice a year, so a piece can wait a while. I am happy to talk about commissions.",
+    "email": "edda@marsh.example.com",
+    "website": "marsh.example.com",
+    "phone": "07700 900427"
+  },
+  "cover": {
+    "src": "art/edda-marsh/saltglaze-2.svg",
+    "alt": "Generated flat illustration of a golden vessel on a green ground",
+    "caption": "Salt-glaze jug"
+  },
+  "projects": [
+    {
+      "title": "Salt-glaze table set",
+      "client": "Moorside Inn",
+      "year": 2025,
+      "role": "Maker",
+      "summary": "Plates, bowls and jugs for a village inn, glazed in four colours from the same clay.",
+      "problem": "The inn wanted plates that could take daily use and still look handmade.",
+      "approach": "A single stoneware body, fired in the wood kiln, with four glazes from local ash.",
+      "outcome": "The set is in use at the inn every day.",
+      "images": [
+        { "src": "art/edda-marsh/saltglaze-1.svg", "alt": "Generated vessel in ochre glaze on a paper ground", "caption": "Ochre jug" },
+        { "src": "art/edda-marsh/saltglaze-2.svg", "alt": "Generated vessel in white glaze on a deep green ground", "caption": "White jug" },
+        { "src": "art/edda-marsh/saltglaze-3.svg", "alt": "Generated vessel in blue glaze", "caption": "Blue bowl" },
+        { "src": "art/edda-marsh/saltglaze-4.svg", "alt": "Generated vessel in rust glaze", "caption": "Rust pitcher" }
+      ]
+    },
+    {
+      "title": "Tea bowls",
+      "year": 2024,
+      "role": "Maker",
+      "summary": "Two bowls from one wood firing, made to be held in both hands.",
+      "images": [
+        { "src": "art/edda-marsh/bowls-1.svg", "alt": "Generated vessel in rust glaze on a pale ground", "caption": "Bowl, rust" },
+        { "src": "art/edda-marsh/bowls-2.svg", "alt": "Generated vessel in white glaze on a deep green ground", "caption": "Bowl, white" }
+      ]
+    },
+    {
+      "title": "Kitchen wall",
+      "client": "A private client",
+      "year": 2023,
+      "role": "Woodworker",
+      "summary": "An oak wall of shelves and hooks, joined without screws.",
+      "approach": "Every joint is a through-tenon wedged from the front, so the wall can be taken apart.",
+      "images": [
+        { "src": "art/edda-marsh/kitchen-wall.svg", "alt": "Generated wooden boards with a pale interlocking joint shape on top", "caption": "Detail of the joint" }
+      ]
+    },
+    {
+      "title": "Jugs for the market",
+      "year": 2024,
+      "role": "Maker",
+      "summary": "Three jugs from a market stall run.",
+      "images": [
+        { "src": "art/edda-marsh/jugs-1.svg", "alt": "Generated tall vessel in blue glaze", "caption": "Jug one" },
+        { "src": "art/edda-marsh/jugs-2.svg", "alt": "Generated tall vessel in rust glaze", "caption": "Jug two" },
+        { "src": "art/edda-marsh/jugs-3.svg", "alt": "Generated tall vessel in green glaze", "caption": "Jug three" }
+      ]
+    },
+    {
+      "title": "Kiln day",
+      "year": 2025,
+      "role": "Maker",
+      "summary": "Opening the wood kiln after four days of cooling.",
+      "images": [
+        { "src": "art/edda-marsh/kiln-day.svg", "alt": "Generated wooden boards with a pale joint shape", "caption": "Shelf for the kiln-day pots" }
+      ]
+    }
+  ]
+}

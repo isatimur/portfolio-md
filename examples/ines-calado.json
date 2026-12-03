@@ -1,0 +1,71 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/portfolio-md/main/schema/portfolio-md.schema.json",
+  "lang": "pt-PT",
+  "theme": "illustrator",
+  "paper": "a4",
+  "person": {
+    "name": "Inês Calado",
+    "role": "Designer de azulejos",
+    "tagline": "Painéis pintados à mão, do desenho ao forno.",
+    "location": "Braga, Portugal",
+    "about": "Desenho azulejos para cafés, escolas e fachadas de casas. Pinto cada painel em azul de cobalto sobre fundo branco e acompanho a obra até ao último azulejo colocado.",
+    "email": "ines@calado.example.com",
+    "website": "calado.example.com"
+  },
+  "cover": {
+    "src": "art/ines-calado/rua-flores-1.svg",
+    "alt": "Desenho gerado de um azulejo azul e branco com um motivo de losango",
+    "caption": "Rua das Flores, detalhe"
+  },
+  "projects": [
+    {
+      "title": "Painel da Rua das Flores",
+      "client": "Associação de Moradores",
+      "year": 2025,
+      "role": "Desenho e pintura",
+      "summary": "Um painel de azulejos para a fachada de uma casa de esquina, com quatro motivos que repetem o desenho das portas da rua.",
+      "problem": "A fachada estava nua e a associação queria um painel que contasse a história da rua.",
+      "approach": "Quatro motivos pintados à mão, um por cada porta, repetidos em linhas.",
+      "outcome": "O painel foi colocado pelos próprios moradores.",
+      "images": [
+        { "src": "art/ines-calado/rua-flores-1.svg", "alt": "Desenho gerado de azulejos azuis e brancos com losangos", "caption": "Motivo da porta um" },
+        { "src": "art/ines-calado/rua-flores-2.svg", "alt": "Desenho gerado de azulejos azuis e brancos com flores", "caption": "Motivo da porta dois" },
+        { "src": "art/ines-calado/rua-flores-3.svg", "alt": "Desenho gerado de azulejos azuis e brancos com círculos", "caption": "Motivo da porta três" },
+        { "src": "art/ines-calado/rua-flores-4.svg", "alt": "Desenho gerado de azulejos azuis e brancos com pétalas", "caption": "Motivo da porta quatro" }
+      ]
+    },
+    {
+      "title": "Café Lusitano",
+      "client": "Café Lusitano",
+      "year": 2024,
+      "role": "Desenho e pintura",
+      "summary": "Um friso comprido por cima do balcão e um painel quadrado ao lado da porta.",
+      "images": [
+        { "src": "art/ines-calado/cafe-friso.svg", "alt": "Desenho gerado de uma faixa de azulejos azuis e brancos", "caption": "Friso do balcão" },
+        { "src": "art/ines-calado/cafe-painel.svg", "alt": "Desenho gerado de um painel quadrado de azulejos azuis", "caption": "Painel da porta" }
+      ]
+    },
+    {
+      "title": "Escola do Monte",
+      "client": "Agrupamento de Escolas do Monte",
+      "year": 2023,
+      "role": "Desenho com as crianças",
+      "summary": "Três painéis desenhados com as turmas do quarto ano e pintados por mim no ateliê.",
+      "images": [
+        { "src": "art/ines-calado/escola-1.svg", "alt": "Desenho gerado de um painel vertical de azulejos", "caption": "Painel das flores" },
+        { "src": "art/ines-calado/escola-2.svg", "alt": "Desenho gerado de um painel vertical de azulejos com círculos", "caption": "Painel dos peixes" },
+        { "src": "art/ines-calado/escola-3.svg", "alt": "Desenho gerado de um painel vertical de azulejos com pétalas", "caption": "Painel das estrelas" }
+      ]
+    },
+    {
+      "title": "Fonte do Largo",
+      "client": "Junta de Freguesia",
+      "year": 2022,
+      "role": "Desenho e pintura",
+      "summary": "O revestimento da fonte do largo, pintado em azul sobre branco.",
+      "images": [
+        { "src": "art/ines-calado/fonte.svg", "alt": "Desenho gerado de uma parede de azulejos azuis e brancos", "caption": "Revestimento da fonte" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/isatimur/portfolio-md/main/schema/portfolio-md.schema.json",
+  "title": "Portfolio",
+  "description": "A person or studio, their projects with pictures, and optional testimonials and awards. Rendered to a landscape PDF deck, a one-page site and a contact sheet.",
+  "type": "object",
+  "required": ["person", "projects"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "lang": {
+      "type": "string",
+      "pattern": "^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8})*$",
+      "default": "en",
+      "description": "BCP 47 language tag. Sets the fixed labels (en, pt, es, fr, de) and, for Arabic, Hebrew, Persian and Urdu, right-to-left pages."
+    },
+    "theme": { "enum": ["architect", "illustrator", "photographer", "designer", "craftsperson"], "default": "architect" },
+    "paper": { "enum": ["a4", "letter", "16x9"], "default": "a4", "description": "Landscape page size of the PDF deck." },
+    "person": {
+      "type": "object",
+      "required": ["name"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string", "minLength": 1, "maxLength": 80, "description": "A person or a studio." },
+        "role": { "type": "string", "maxLength": 80 },
+        "tagline": { "type": "string", "maxLength": 160 },
+        "location": { "type": "string", "maxLength": 80 },
+        "about": { "type": "string", "maxLength": 1200, "description": "A short bio. A blank line starts a paragraph." },
+        "email": { "type": "string", "maxLength": 120 },
+        "website": { "type": "string", "maxLength": 120 },
+        "phone": { "type": "string", "maxLength": 40 }
+      }
+    },
+    "cover": { "$ref": "#/$defs/image", "description": "An optional picture for the cover page and the top of the site." },
+    "projects": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 24,
+      "items": {
+        "type": "object",
+        "required": ["title"],
+        "additionalProperties": false,
+        "properties": {
+          "title": { "type": "string", "minLength": 1, "maxLength": 100 },
+          "client": { "type": "string", "maxLength": 80 },
+          "year": { "oneOf": [{ "type": "string", "maxLength": 12 }, { "type": "integer", "minimum": 1000, "maximum": 9999 }] },
+          "role": { "type": "string", "maxLength": 80 },
+          "summary": { "type": "string", "maxLength": 400 },
+          "problem": { "type": "string", "maxLength": 500 },
+          "approach": { "type": "string", "maxLength": 500 },
+          "outcome": { "type": "string", "maxLength": 500 },
+          "quote": {
+            "type": "object",
+            "required": ["text", "name"],
+            "additionalProperties": false,
+            "properties": {
+              "text": { "type": "string", "minLength": 1, "maxLength": 400 },
+              "name": { "type": "string", "minLength": 1, "maxLength": 80 },
+              "role": { "type": "string", "maxLength": 80 }
+            },
+            "description": "Only a quote the person gave you. Never invented."
+          },
+          "layout": { "enum": ["hero", "two-up", "grid", "split", "quote"], "description": "Leave out to let the engine choose from the image count and shapes." },
+          "images": { "type": "array", "maxItems": 24, "items": { "$ref": "#/$defs/image" } }
+        }
+      }
+    },
+    "testimonials": {
+      "type": "array",
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "required": ["quote", "name"],
+        "additionalProperties": false,
+        "properties": {
+          "quote": { "type": "string", "minLength": 1, "maxLength": 400 },
+          "name": { "type": "string", "minLength": 1, "maxLength": 80 },
+          "role": { "type": "string", "maxLength": 80 }
+        }
+      },
+      "description": "Only as given by the person. Never invented."
+    },
+    "awards": {
+      "type": "array",
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "required": ["title"],
+        "additionalProperties": false,
+        "properties": {
+          "title": { "type": "string", "minLength": 1, "maxLength": 100 },
+          "issuer": { "type": "string", "maxLength": 80 },
+          "year": { "type": "string", "maxLength": 12 }
+        }
+      },
+      "description": "Only as given by the person. Never invented."
+    }
+  },
+  "$defs": {
+    "image": {
+      "type": "object",
+      "required": ["src", "alt"],
+      "additionalProperties": false,
+      "properties": {
+        "src": { "type": "string", "minLength": 1, "description": "A local file path (relative to the JSON file; embedded), an https URL the user gave, or a base64 image data URI. Never fetched." },
+        "alt": { "type": "string", "minLength": 1, "maxLength": 200, "description": "What the picture shows, for people who cannot see it." },
+        "caption": { "type": "string", "maxLength": 160 },
+        "width": { "type": "number", "exclusiveMinimum": 0, "description": "Pixel width. Needed for URL images so the layout knows the shape." },
+        "height": { "type": "number", "exclusiveMinimum": 0 }
+      }
+    }
+  }
+}

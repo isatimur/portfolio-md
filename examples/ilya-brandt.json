@@ -1,0 +1,77 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/portfolio-md/main/schema/portfolio-md.schema.json",
+  "lang": "en",
+  "theme": "photographer",
+  "paper": "16x9",
+  "person": {
+    "name": "Ilya Brandt",
+    "role": "Landscape and interior photographer",
+    "tagline": "Long light, empty rooms and places just before anyone arrives.",
+    "location": "Rotterdam, Netherlands",
+    "about": "I photograph places in the hour when they are theirs alone. My work has grown from salt flats and harbours to the quiet rooms of houses and studios.\n\nI work alone, with one camera and a tripod.",
+    "email": "ilya@brandt.example.com",
+    "website": "brandt.example.com",
+    "phone": "+44 7700 900311"
+  },
+  "cover": {
+    "src": "art/ilya-brandt/flats-1.svg",
+    "alt": "Generated gradient landscape: layered dunes under a sun on a dusk sky",
+    "caption": "Salt Flats, Dawn"
+  },
+  "projects": [
+    {
+      "title": "Salt Flats, Dawn",
+      "year": 2024,
+      "role": "Personal series",
+      "summary": "Three mornings on a salt flat, each one a little earlier than the last.",
+      "approach": "One lens, one tripod, the same horizon on every frame.",
+      "images": [
+        { "src": "art/ilya-brandt/flats-1.svg", "alt": "Generated landscape of layered dunes under a pale sun", "caption": "First morning" },
+        { "src": "art/ilya-brandt/flats-2.svg", "alt": "Generated landscape of dunes in orange and purple", "caption": "Second morning" },
+        { "src": "art/ilya-brandt/flats-3.svg", "alt": "Generated landscape of dunes in teal and mint", "caption": "Third morning" }
+      ]
+    },
+    {
+      "title": "Night Shift",
+      "client": "Harbour Works Magazine",
+      "year": 2023,
+      "role": "Commissioned photographer",
+      "summary": "A long exposure of the port after midnight, when the cranes keep working and the streets are empty.",
+      "images": [
+        { "src": "art/ilya-brandt/night-shift.svg", "alt": "Generated panorama of coloured light streaks on black", "caption": "Port of Rotterdam, 01:40" }
+      ]
+    },
+    {
+      "title": "Quiet Rooms",
+      "client": "Studio Vane",
+      "year": 2025,
+      "role": "Interior photographer",
+      "summary": "Four rooms in a renovated house, photographed with the daylight the architects planned for.",
+      "images": [
+        { "src": "art/ilya-brandt/rooms-1.svg", "alt": "Generated interior with a window and a pool of light", "caption": "Kitchen" },
+        { "src": "art/ilya-brandt/rooms-2.svg", "alt": "Generated interior with a window and a low bench", "caption": "Landing" },
+        { "src": "art/ilya-brandt/rooms-3.svg", "alt": "Generated interior with a tall window", "caption": "Study" },
+        { "src": "art/ilya-brandt/rooms-4.svg", "alt": "Generated interior in warm tones", "caption": "Bedroom" }
+      ]
+    },
+    {
+      "title": "Harbour, Slow",
+      "year": 2022,
+      "role": "Personal series",
+      "summary": "Two long afternoons on the quay.",
+      "images": [
+        { "src": "art/ilya-brandt/harbour-1.svg", "alt": "Generated soft circles of coloured light on dark blue", "caption": "Lights on the water" },
+        { "src": "art/ilya-brandt/harbour-2.svg", "alt": "Generated layered horizon over a dusk sky", "caption": "The last boat" }
+      ]
+    },
+    {
+      "title": "Winter Orchard",
+      "year": 2021,
+      "role": "Personal series",
+      "summary": "A single tree, photographed through one winter.",
+      "images": [
+        { "src": "art/ilya-brandt/orchard.svg", "alt": "Generated soft glowing circles on a dark ground", "caption": "January" }
+      ]
+    }
+  ]
+}

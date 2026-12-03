@@ -1,0 +1,83 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/portfolio-md/main/schema/portfolio-md.schema.json",
+  "lang": "en",
+  "theme": "illustrator",
+  "paper": "a4",
+  "person": {
+    "name": "Odalys Finch",
+    "role": "Illustrator for children's books",
+    "tagline": "Round animals, loud colours and quiet jokes in the corners.",
+    "location": "Bristol, United Kingdom",
+    "about": "I draw picture books, posters and the occasional soup label. I start with a pencil, scan it, and colour it flat so the page stays happy when it is printed small.",
+    "email": "odalys@finch.example.com",
+    "website": "finch.example.com",
+    "phone": "07700 900204"
+  },
+  "cover": {
+    "src": "art/odalys-finch/hens-1.svg",
+    "alt": "Generated flat illustration of a round pink creature with big eyes on a pale yellow ground",
+    "caption": "From The Lighthouse Hens"
+  },
+  "projects": [
+    {
+      "title": "The Lighthouse Hens",
+      "client": "Tern Row Books",
+      "year": 2025,
+      "role": "Author and illustrator",
+      "summary": "A picture book about four hens who keep a lighthouse lit through one very windy night.",
+      "problem": "The story needed a lighthouse that felt cosy, not lonely.",
+      "approach": "I gave every hen her own colour and her own window, so the light moves up the tower one hen at a time.",
+      "outcome": "The book goes to print this spring.",
+      "images": [
+        { "src": "art/odalys-finch/hens-1.svg", "alt": "Generated illustration of a pink round creature", "caption": "Hen one wakes up" },
+        { "src": "art/odalys-finch/hens-2.svg", "alt": "Generated illustration of a round creature in a new colour", "caption": "Hen two finds the lamp" },
+        { "src": "art/odalys-finch/hens-3.svg", "alt": "Generated illustration of a round creature with wide eyes", "caption": "Hen three counts the stairs" },
+        { "src": "art/odalys-finch/hens-4.svg", "alt": "Generated illustration of a round creature smiling", "caption": "Hen four tells the sea to hush" }
+      ]
+    },
+    {
+      "title": "Bus Stop Zoo",
+      "client": "Greenway Transport Group",
+      "year": 2024,
+      "role": "Illustrator",
+      "summary": "A set of posters that turn waiting for the bus into a small zoo visit.",
+      "approach": "Two tall posters, each built from bold patterns and one friendly animal.",
+      "images": [
+        { "src": "art/odalys-finch/zoo-1.svg", "alt": "Generated tall poster of a round creature", "caption": "Poster one" },
+        { "src": "art/odalys-finch/zoo-2.svg", "alt": "Generated tall poster of colourful blobs and crosses", "caption": "Poster two" }
+      ]
+    },
+    {
+      "title": "Pocket Moon",
+      "client": "Night Owl Cards",
+      "year": 2023,
+      "role": "Illustrator",
+      "summary": "A bedtime card with a yellow moon that fits in a coat pocket.",
+      "outcome": "The card went into the shop in two sizes.",
+      "images": [
+        { "src": "art/odalys-finch/pocket-moon.svg", "alt": "Generated illustration of a yellow moon over pink hills on a dark blue sky", "caption": "Pocket Moon, front of the card" }
+      ]
+    },
+    {
+      "title": "Moth Parade",
+      "client": "Marsh Lane Gallery",
+      "year": 2022,
+      "role": "Illustrator",
+      "summary": "A window display of paper moths for a gallery on a quiet street, cut by hand and hung on fishing line."
+    },
+    {
+      "title": "Soup Club",
+      "client": "The Thursday Soup Club",
+      "year": 2024,
+      "role": "Label designer",
+      "summary": "Five labels for five soups, each with its own creature.",
+      "images": [
+        { "src": "art/odalys-finch/soup-1.svg", "alt": "Generated label art of a round creature", "caption": "Tomato" },
+        { "src": "art/odalys-finch/soup-2.svg", "alt": "Generated label art of colourful shapes", "caption": "Pea and mint" },
+        { "src": "art/odalys-finch/soup-3.svg", "alt": "Generated label art of a creature", "caption": "Lentil" },
+        { "src": "art/odalys-finch/soup-4.svg", "alt": "Generated label art of colourful shapes", "caption": "Carrot" },
+        { "src": "art/odalys-finch/soup-5.svg", "alt": "Generated label art of a creature", "caption": "Leek" }
+      ]
+    }
+  ]
+}

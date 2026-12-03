@@ -1,0 +1,50 @@
+{
+  "name": "portfolio-md",
+  "version": "0.1.0",
+  "description": "Give your agent your projects and pictures, get a portfolio PDF and a one-page site to send to clients. Agent skill and zero-dependency Node CLI.",
+  "type": "module",
+  "bin": {
+    "portfolio-md": "cli/portfolio-md.mjs"
+  },
+  "files": [
+    "cli",
+    "schema",
+    "skills",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "check": "node scripts/check-repo.mjs",
+    "print-check": "node scripts/print-check.mjs",
+    "art": "node scripts/make-art.mjs",
+    "site": "node scripts/build-site.mjs",
+    "og": "node scripts/og/render-og.mjs",
+    "shots": "node scripts/shoot-site.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "portfolio",
+    "pdf",
+    "one-page-site",
+    "contact-sheet",
+    "agent-skill",
+    "claude-code",
+    "claude-skill",
+    "skills",
+    "cli"
+  ],
+  "author": "Timur Isachenko (https://github.com/isatimur)",
+  "homepage": "https://isatimur.github.io/portfolio-md/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/isatimur/portfolio-md.git"
+  },
+  "bugs": {
+    "url": "https://github.com/isatimur/portfolio-md/issues"
+  },
+  "license": "MIT"
+}

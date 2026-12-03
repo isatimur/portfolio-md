@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "portfolio-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Give your agent your projects and pictures, get a portfolio PDF and a one-page site to send to clients. Install via /plugin marketplace add isatimur/portfolio-md or npx skills add isatimur/portfolio-md.",
+  "plugins": [
+    {
+      "name": "portfolio-md",
+      "source": "./",
+      "description": "portfolio-md skill: projects and pictures → JSON → validate → theme previews → a landscape PDF, a one-page site and a contact sheet.",
+      "homepage": "https://isatimur.github.io/portfolio-md/",
+      "license": "MIT",
+      "keywords": ["portfolio", "pdf", "one-page-site", "agent-skill"]
+    }
+  ]
+}
